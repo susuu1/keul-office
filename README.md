@@ -12,9 +12,4 @@
 ## 업데이트 방법
 
 원본 대시보드가 바뀌면 암호문을 다시 만들어 두 브랜치(`main`, `gh-pages`)에 함께 올립니다.
-
-```
-python3 work/keul-office-build/build.py     # index.html, manifest.json, sw.js, 아이콘 재생성
-cd work/keul-office && git add -A && git commit -m "대시보드 갱신"
-git push origin main && git push origin main:gh-pages
-```
+잠금 화면의 "이 기기에서 잠금 해제 유지"로 저장된 기기는, 암호문을 새로 만들면 다시 PIN을 입력해야 합니다.
