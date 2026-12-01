@@ -1,7 +1,7 @@
 {
   "name": "클 비서실",
   "short_name": "클 비서실",
-  "description": "배수현 님의 비서실 대시보드",
+  "description": "잠금이 걸린 비서실 대시보드",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
